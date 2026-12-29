@@ -1,8 +1,8 @@
 {
   "_leia": "Dados do site do Impact Groove. Campo vazio não aparece na página. Depois de mudar, rode: node impactgroove/gerar.js",
   "site": {
-    "base": "https://amplitudelab.github.io/impactgroove/",
-    "indexar": false,
+    "base": "https://impactgroove.com.br/",
+    "indexar": true,
     "midia": "https://amplitudelab.github.io/media-impactgroove/"
   },
   "artista": {

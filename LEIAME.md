@@ -1,8 +1,8 @@
 # Impact Groove · site oficial
 
-Site do DJ e produtor **Impact Groove** (Marcello Souza), feito pela Amplitude Lab. Endereço
-provisório: `amplitudelab.github.io/impactgroove/` (português) e `.../impactgroove/en/` (inglês);
-definitivo: `impactgroove.com.br`, quando o artista registrar (ver "Domínio próprio"). Até
+Site do DJ e produtor **Impact Groove** (Marcello Souza), feito pela Amplitude Lab:
+`impactgroove.com.br` (português) e `impactgroove.com.br/en/` (inglês). O endereço
+`amplitudelab.github.io/impactgroove/` manda para o domínio (ver "Domínio próprio"). Até
 dez 2026 morava em `amplitudelab/lab`, na pasta `impactgroove/`. Tudo fica neste repositório (fontes, fotos, vídeos, áudio), sem CDN e sem biblioteca. A única
 coisa de fora é o player do SoundCloud, que só carrega quando a pessoa pede.
 
@@ -223,6 +223,8 @@ precisa de licença paga (remotion.pro).
 
 ## Domínio próprio
 
+O domínio foi registrado pelo artista e ligado em 29/12/2026. O passo a passo fica como registro.
+
 **Só ligue depois que o domínio estiver registrado.** Com o arquivo `CNAME` no ar, o GitHub manda
 todo mundo para o domínio; se ele não existir ainda, o site some.
 
@@ -244,4 +246,3 @@ manda para o domínio. Para desfazer: apague o `CNAME`, volte `site.base` e `sit
 - Datas do Psymind e do Psy Festival de Campinas (o arquivo veio como "Psyclub"; ele corrigiu o nome em 28/12/2026).
 - Gênero musical como ele se apresenta (o site não diz um gênero porque o material não diz).
 - Release em inglês revisado por ele (o do site foi escrito a partir do português).
-- Registro do domínio `impactgroove.com.br` (ver "Domínio próprio").
